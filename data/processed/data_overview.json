@@ -1,0 +1,39 @@
+{
+  "question_count": 400,
+  "submission_example_count": 400,
+  "manual_txt_count": 21,
+  "question_sample": [
+    {
+      "id": 1,
+      "question": "请问你们家的商品支持7天无理由退换货吗？\n需要自己承担运费吗？"
+    },
+    {
+      "id": 2,
+      "question": "我想咨询一下，你们的售后维修服务范围是什么？\n如果是人为损坏的，能维修吗？维修费用怎么算？"
+    },
+    {
+      "id": 3,
+      "question": "请问你们的商品能开发票吗？发票类型是什么？\n多久能收到呢？"
+    }
+  ],
+  "manual_sample": [
+    {
+      "file_name": "VR头显手册.txt",
+      "file_path": "D:\\1Work\\PythonProList\\customer-agent-rag\\data\\raw\\KownledgeBase\\手册\\VR头显手册.txt",
+      "text_preview": "使用说明书\n# 警告 使用本产品前，请仔细阅读本说明书及配套硬件的相关手册，并遵守所有警告及安装说明。请妥善保管，以备日后参考。\n● VR头显不适用于12岁以下儿童。\n● 若您感到疲劳、头晕、头昏、恶心、身体不适、处于醉酒或服药状态，或运动感、平衡感受损，请勿使用PS VR。若您患有严重疾病，使用PS VR前请咨询医生。\n● 佩戴VR头显会限制您对周围真实环境的视野。VR头显无法检测障碍物。使用前",
+      "text_length": 5162
+    },
+    {
+      "file_name": "人体工学椅手册.txt",
+      "file_path": "D:\\1Work\\PythonProList\\customer-agent-rag\\data\\raw\\KownledgeBase\\手册\\人体工学椅手册.txt",
+      "text_preview": "# 组装说明 请阅读本手册 \n 在阅读并理解本手册中的说明前，请勿使用本产品。请妥善保管本手册以备日后查阅。检查各类配件 \n 配件详情 <PIC> 使用椅子前须知 安装说明 请保留原包装箱，以备可能需要退换产品时使用。用螺丝将 C1 与 C2 组装在一起 <PIC> 安装脚轮。用底座盖盖住底座中心，并安装气杆。 <PIC> 安装底盘。 <PIC> 安装脚踏，然后套上橡胶圈。 <PIC> 将座椅放置",
+      "text_length": 795
+    },
+    {
+      "file_name": "健身单车手册.txt",
+      "file_path": "D:\\1Work\\PythonProList\\customer-agent-rag\\data\\raw\\KownledgeBase\\手册\\健身单车手册.txt",
+      "text_preview": "# 请遵守以下警告：阅读并理解本机上的所有警告。！仔细阅读并理解装配说明。装配产品时，请始终让旁观者和儿童远离。在得到指示前，请勿将电源连接到机器上。请勿在室外、潮湿或湿润环境中装配本机。请在合适的工作区域完成装配，远离行人通道和旁观者。本机部分部件可能较重或难以握持。进行涉及这些部件的装配步骤时，请由另一人协助。请勿独自完成需要重物搬运或姿势别扭的操作步骤。将本机放置在坚固、水平的平面上。请勿试",
+      "text_length": 11464
+    }
+  ]
+}

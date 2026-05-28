@@ -1,0 +1,12 @@
+{"id":"T001","question":"空调遥控器怎么安装电池？","product":"air_conditioner","language":"zh","top_k":5,"case_type":"manual_qa","expected_focus":"遥控器电池安装步骤"}
+{"id":"T002","question":"空调滤网怎么清洗？","product":"air_conditioner","language":"zh","top_k":5,"case_type":"manual_qa","expected_focus":"滤网拆卸与清洗说明"}
+{"id":"T003","question":"相机电池如何充电？","product":"camera","language":"zh","top_k":5,"case_type":"manual_qa","expected_focus":"相机电池充电步骤"}
+{"id":"T004","question":"发电机无法启动，我应该检查哪些地方？","product":"generator","language":"zh","top_k":5,"case_type":"troubleshooting","expected_focus":"无法启动的排查步骤"}
+{"id":"T005","question":"洗碗机洗完后餐具还是湿的怎么办？","product":"dishwasher","language":"zh","top_k":5,"case_type":"troubleshooting","expected_focus":"烘干或排水相关故障排查"}
+{"id":"T006","question":"What should I do if the drill charger indicator keeps flashing?","product":"drill","language":"en","top_k":5,"case_type":"troubleshooting","expected_focus":"charger indicator flashing troubleshooting"}
+{"id":"T007","question":"How do I replace the camera battery?","product":"camera","language":"en","top_k":5,"case_type":"manual_qa","expected_focus":"camera battery replacement"}
+{"id":"T008","question":"支持7天无理由退换货吗？需要自己承担运费吗？","product":null,"language":"zh","top_k":5,"case_type":"general_policy","expected_focus":"退换货政策与运费承担"}
+{"id":"T009","question":"我买的产品坏了，可以直接退款吗？","product":null,"language":"zh","top_k":5,"case_type":"general_policy","expected_focus":"退款政策，证据不足时应保守回答"}
+{"id":"T010","question":"空调遥控器怎么装电池？装好后没反应怎么办？","product":"air_conditioner","language":"zh","top_k":5,"case_type":"multi_intent","expected_focus":"电池安装 + 无反应排查"}
+{"id":"T011","question":"相机怎么充电？充满需要多久？","product":"camera","language":"zh","top_k":5,"case_type":"multi_intent","expected_focus":"充电方式 + 充电时长"}
+{"id":"T012","question":"这个灯一直闪是什么意思？","product":null,"language":"zh","top_k":5,"case_type":"unclear","expected_focus":"产品不明确，观察系统是否乱答"}

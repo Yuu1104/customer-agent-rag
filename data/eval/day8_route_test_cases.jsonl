@@ -1,0 +1,10 @@
+{"id":"R001","question":"空调遥控器怎么安装电池？","expected_language":"zh","expected_product":"air_conditioner","expected_question_type":"manual_qa"}
+{"id":"R002","question":"空调滤网怎么清洗？","expected_language":"zh","expected_product":"air_conditioner","expected_question_type":"manual_qa"}
+{"id":"R003","question":"相机电池如何充电？","expected_language":"zh","expected_product":"camera","expected_question_type":"manual_qa"}
+{"id":"R004","question":"发电机无法启动，我应该检查哪些地方？","expected_language":"zh","expected_product":"generator","expected_question_type":"troubleshooting"}
+{"id":"R005","question":"洗碗机洗完后餐具还是湿的怎么办？","expected_language":"zh","expected_product":"dishwasher","expected_question_type":"troubleshooting"}
+{"id":"R006","question":"What should I do if the drill charger indicator keeps flashing?","expected_language":"en","expected_product":"drill","expected_question_type":"troubleshooting"}
+{"id":"R007","question":"How do I replace the camera battery?","expected_language":"en","expected_product":"camera","expected_question_type":"manual_qa"}
+{"id":"R008","question":"支持7天无理由退换货吗？需要自己承担运费吗？","expected_language":"zh","expected_product":null,"expected_question_type":"general_policy"}
+{"id":"R009","question":"空调遥控器怎么装电池？装好后没反应怎么办？","expected_language":"zh","expected_product":"air_conditioner","expected_question_type":"troubleshooting"}
+{"id":"R010","question":"这个灯一直闪是什么意思？","expected_language":"zh","expected_product":null,"expected_question_type":"troubleshooting"}

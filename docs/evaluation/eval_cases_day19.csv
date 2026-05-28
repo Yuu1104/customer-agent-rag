@@ -1,0 +1,31 @@
+id,question,case_type,expected_product,expected_language,expected_need_decompose,expected_keywords
+D19_001,空调遥控器怎么装电池？,manual_qa,air_conditioner,zh,0,遥控器;电池;正负极
+D19_002,空调滤网怎么清洗？,manual_qa,air_conditioner,zh,0,滤网;清洗
+D19_003,发电机无法启动，我应该检查哪些地方？,troubleshooting,generator,zh,0,启动;燃油;火花塞
+D19_004,发电机运行时噪音很大怎么办？,troubleshooting,generator,zh,0,噪音;检查;维护
+D19_005,电钻充电器指示灯一直闪怎么办？,troubleshooting,drill,zh,0,充电器;指示灯
+D19_006,电钻怎么更换钻头？,manual_qa,drill,zh,0,钻头;夹头
+D19_007,相机电池怎么安装？,manual_qa,camera,zh,0,相机;电池
+D19_008,相机无法开机应该检查什么？,troubleshooting,camera,zh,0,开机;电池
+D19_009,支持7天无理由退换货吗？需要自己承担运费吗？,multi_intent,general,zh,1,退换货;运费
+D19_010,可以开发票吗？售后电话是多少？,multi_intent,general,zh,1,发票;售后
+D19_011,What should I do if the drill charger indicator keeps flashing?,english,drill,en,0,charger;indicator;flashing
+D19_012,How do I install the camera battery?,english,camera,en,0,camera;battery;install
+D19_013,The generator does not start. What should I check first?,english,generator,en,0,generator;start;check
+D19_014,空调不制冷和遥控器没反应分别怎么处理？,multi_intent,air_conditioner,zh,1,不制冷;遥控器
+D19_015,洗碗机排水不畅怎么办？,troubleshooting,dishwasher,zh,0,排水;堵塞
+D19_016,VR头显使用时头晕应该怎么办？,troubleshooting,vr_headset,zh,0,头晕;停止使用;休息
+D19_017,吹风机过热自动断电正常吗？,troubleshooting,hair_dryer,zh,0,过热;断电
+D19_018,冰箱温度怎么调？,manual_qa,refrigerator,zh,0,温度;调节
+D19_019,健身追踪器怎么连接手机？,manual_qa,fitness_tracker,zh,0,连接;手机
+D19_020,蓝牙鼠标连接不上电脑怎么办？,troubleshooting,mouse,zh,0,蓝牙;连接
+D19_021,VR头显画面模糊怎么调？,troubleshooting,vr_headset,zh,0,画面;模糊
+D19_022,人体工学椅怎么调节扶手高度？,manual_qa,ergonomic_chair,zh,0,扶手;高度
+D19_023,水泵不上水应该检查什么？,troubleshooting,water_pump,zh,0,水泵;不上水
+D19_024,烤箱预热需要多久？,manual_qa,oven,zh,0,预热;时间
+D19_025,可编程温控器怎么设置时间？,manual_qa,thermostat,zh,0,时间;设置
+D19_026,键盘快捷键失灵怎么办？,troubleshooting,keyboard,zh,0,快捷键;键盘
+D19_027,产品坏了可以直接换新吗？,policy,general,zh,0,售后;换新
+D19_028,没有说明书里的证据时你应该怎么回答？,policy,general,zh,0,证据不足;人工客服
+D19_029,空调滤网清洗后还不制冷怎么办？,troubleshooting,air_conditioner,zh,0,滤网;不制冷
+D19_030,Can I return the product and who pays for shipping?,multi_intent,general,en,1,return;shipping
